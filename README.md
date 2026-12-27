@@ -29,11 +29,18 @@ cd primo-pre-test
 bun install
 ```
 
-<!-- Run the program -->
-<!---->
-<!-- ```bash -->
-<!-- bun start -->
-<!-- ``` -->
+Run an example
+
+Run this command from the project root. Change the array values to try other inputs.
+
+```bash
+bun -e 'import { merge } from "./src/index.ts"; console.log(merge([1, 4], [2, 3], [6, 5]));'
+```
+
+Expected output:
+```
+[ 1, 2, 3, 4, 5, 6 ]
+```
 
 Run tests
 
