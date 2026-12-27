@@ -1,0 +1,17 @@
+{
+  "name": "primo-pre-test",
+  "module": "index.ts",
+  "type": "module",
+  "private": false,
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "test": "vitest"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "vitest": "^5.1.2"
+  },
+  "peerDependencies": {
+    "typescript": "^7.1.2"
+  }
+}
