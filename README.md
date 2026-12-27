@@ -1,4 +1,4 @@
-# PRIMO Pre-Test — Software Tester Intern
+# PRIMO Pre-Test Software Tester Intern
 
 TypeScript solution for question 10 of the PRIMO Pre-Test.
 
