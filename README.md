@@ -29,11 +29,11 @@ cd primo-pre-test
 bun install
 ```
 
-Run the program
-
-```bash
-bun start
-```
+<!-- Run the program -->
+<!---->
+<!-- ```bash -->
+<!-- bun start -->
+<!-- ``` -->
 
 Run tests
 
